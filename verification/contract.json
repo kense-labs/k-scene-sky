@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K 程序化天空盒与环境光照辐射度求值器，按仰角(-90..90°)与浊度插值天顶/地平/地面辐射度。",
+  "domain": "仰角(-100..100°)、浊度(0..12)共 24 组环境光照验证。",
+  "mutant": [
+    "    if req.elevation_deg < -90 || req.elevation_deg > 90 {",
+    "    if req.elevation_deg < -120 || req.elevation_deg > 90 {"
+  ]
+}
