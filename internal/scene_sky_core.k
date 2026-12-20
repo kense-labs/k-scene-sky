@@ -1,4 +1,4 @@
-namespace core;
+namespace scene_sky_core;
 
 import std;
 

@@ -1,7 +1,7 @@
 namespace scene_sky;
 
 import std;
-import .internal.core;
+import .internal.scene_sky_core;
 
 struct SkyQuery {
     elevation_deg: i64 = 45,
@@ -32,6 +32,6 @@ fn sample_environment(req: SkyQuery&) -> EnvSample {
     if req.turbidity < 1 || req.turbidity > 10 {
         return EnvSample { ok: false, rc: 2, .. };
     }
-    let irr = core::sky_irradiance(req.elevation_deg, req.zenith_luma, req.horizon_luma, req.ground_luma);
+    let irr = scene_sky_core::sky_irradiance(req.elevation_deg, req.zenith_luma, req.horizon_luma, req.ground_luma);
     return EnvSample { ok: true, rc: 0, irradiance: irr, above_horizon: req.elevation_deg >= 0 };
 }
