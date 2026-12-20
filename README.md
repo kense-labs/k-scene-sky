@@ -1,6 +1,6 @@
 # k-scene-sky
 
-K1495 · 环境光照贴图 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1495 · 环境光照贴图 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 程序化天空盒与环境光照辐射度求值器，按仰角(-90..90°)与浊度插值天顶/地平/地面辐射度。
 
@@ -11,7 +11,7 @@ K1495 · 环境光照贴图 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import scene_sky;`：
 
 ```sh
-k add kense-labs/k-scene-sky --version "^0.1.0"
+k add kense-labs/k-scene-sky --version "^0.1.1"
 k lock
 k audit
 ```
