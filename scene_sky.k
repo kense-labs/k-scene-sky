@@ -18,14 +18,14 @@ struct EnvSample {
     above_horizon: bool = false,
 }
 
-fn sky_diagnostic(rc: i64) -> const u8[:] {
+inline fn sky_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "elevation_out_of_range"; }
     if rc == 2 { return "invalid_turbidity"; }
     return "unknown_error";
 }
 
-fn sample_environment(req: SkyQuery&) -> EnvSample {
+inline fn sample_environment(req: SkyQuery&) -> EnvSample {
     if req.elevation_deg < -90 || req.elevation_deg > 90 {
         return EnvSample { ok: false, rc: 1, .. };
     }
